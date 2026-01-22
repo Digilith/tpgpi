@@ -1,0 +1,85 @@
+.btn{
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: #4f46e5;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: transform .08s ease, filter .2s ease;
+}
+
+/* Наведение (pointer hover) */
+.btn:hover{
+  filter: brightness(1.08);
+}
+
+/* Нажатие (активация) */
+.btn:active{
+  transform: translateY(1px) scale(0.99);
+  filter: brightness(0.95);
+}
+
+/* База */
+.card{
+  width: 320px;
+  padding: 16px;
+  border-radius: 16px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+.card__img{ width: 100%; display: block; border-radius: 12px; margin-bottom: 12px; }
+.card__title{ margin: 0 0 8px; font-size: 20px; }
+.card__text{ margin: 0 0 14px; line-height: 1.4; }
+.card__actions{ display: flex; gap: 12px; align-items: center; }
+.card__btn{
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform .08s ease, filter .2s ease, box-shadow .2s ease;
+}
+.card__btn:hover{ filter: brightness(1.06); }
+.card__btn:active{ transform: translateY(1px) scale(.99); }
+.card__link{ text-decoration: none; }
+
+/* 1) Skeuomorphism */
+.card--skeuo{
+  background: linear-gradient(#ffffff, #f1f1f1);
+  border: 1px solid #d9d9d9;
+  box-shadow: 0 10px 20px rgba(0,0,0,.18);
+}
+.card--skeuo .card__btn{
+  background: linear-gradient(#ffd27d, #ffb74a);
+  box-shadow: inset 0 2px 0 rgba(255,255,255,.6), 0 6px 12px rgba(0,0,0,.22);
+}
+.card--skeuo .card__link{ color: #7a4b00; }
+
+/* 2) Flat Design */
+.card--flat{
+  background: #ffffff;
+  border: 2px solid #111827;
+  border-radius: 10px;
+  box-shadow: none;
+}
+.card--flat .card__btn{
+  background: #111827;
+  color: #ffffff;
+  border-radius: 10px;
+  box-shadow: none;
+}
+.card--flat .card__link{ color: #111827; text-decoration: underline; }
+
+/* 3) Material Design */
+.card--material{
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.12);
+}
+.card--material .card__btn{
+  background: #7c3aed;
+  color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(124,58,237,.25);
+}
+.card--material .card__link{ color: #7c3aed; }
